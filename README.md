@@ -1,91 +1,100 @@
-# آسان حساب
-
 <div align="center">
 
-<img src="AsanHesab%20logo.png" alt="AsanHesab" width="180">
+<img src="AsanHesab%20logo.png" alt="AsanHesab" width="220">
 
-نرم‌افزار حسابداری آفلاین برای کسب‌وکارهای کوچک افغانستان
+# آسان حساب — AsanHesab
 
-[دانلود نسخه 1.4.3](https://github.com/nasirmoheb/AsanHesab/releases/latest)
+**حسابداری ساده، آفلاین و مطمئن برای کسب‌وکارهای افغانستان**
+
+**Simple, offline, and reliable accounting for Afghan businesses**
+
+[![Latest Release](https://img.shields.io/badge/release-v1.4.3-2563eb?style=for-the-badge)](https://github.com/nasirmoheb/AsanHesab/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows-0f766e?style=for-the-badge)](https://github.com/nasirmoheb/AsanHesab/releases/latest)
+[![Languages](https://img.shields.io/badge/دری_•_پشتو_•_English-multilingual-f97316?style=for-the-badge)](https://github.com/nasirmoheb/AsanHesab)
+
+[<kbd>دانلود نسخه 1.4.3</kbd>](https://github.com/nasirmoheb/AsanHesab/releases/latest)
 
 </div>
 
-## معرفی
+## معرفی | Overview
 
-آسان حساب یک نرم‌افزار حسابداری آفلاین برای مدیریت فروش، مشتریان، تأمین‌کنندگان، موجودی و گزارش‌های مالی است.
+آسان حساب یک نرم‌افزار حسابداری آفلاین است که مدیریت فروش، موجودی، مشتریان، تأمین‌کنندگان، هزینه‌ها و گزارش‌های مالی را در یک محیط ساده و قابل اعتماد گرد هم می‌آورد.
 
-## امکانات
-
-- حسابداری فروش و صورتحساب
-- مدیریت محصولات و موجودی
-- مدیریت مشتریان و تأمین‌کنندگان
-- ثبت هزینه‌ها
-- گزارش‌های مالی و خروجی PDF/Excel
-- چاپ فاکتور و رسید
-- تقویم شمسی
-- پشتیبانی از دری، پشتو و انگلیسی
-- حالت آفلاین و ذخیره‌سازی اطلاعات روی رایانه
-
-## دانلود و نصب
-
-1. آخرین نسخه را از [صفحه انتشارها](https://github.com/nasirmoheb/AsanHesab/releases/latest) دانلود کنید.
-2. فایل `AsanHesab-Setup-1.4.3.exe` را اجرا کنید.
-3. مراحل نصب را تکمیل کنید.
-
-نسخه کنونی: **1.4.3**
-
-سیستم عامل: **Windows**
-
-## شروع کار
-
-پس از نصب، برنامه را اجرا کنید و یکی از گزینه‌های زیر را انتخاب کنید:
-
-- ساخت کسب‌وکار جدید
-- بارگذاری فایل ذخیره‌شده
-- استفاده از داده‌های نمونه
-
-## نیازمندی‌ها
-
-- Windows 10 یا جدیدتر
-- حداقل 4 گیگابایت RAM
-- حداقل 500 مگابایت فضای آزاد
-
-## پشتیبانی
-
-برای گزارش مشکل یا ارسال پیشنهاد از بخش [Issues](https://github.com/nasirmoheb/AsanHesab/issues) استفاده کنید.
+**AsanHesab** is an offline accounting application that brings sales, inventory, customers, suppliers, expenses, and financial reports together in one simple, reliable experience.
 
 ---
 
-# AsanHesab
+## امکانات | Features
 
-**AsanHesab** is an offline accounting application for small businesses in Afghanistan.
+<table>
+  <tr>
+    <td width="50%">
 
-## Features
+### 🧾 فروش و صورتحساب
+ثبت فروش و صدور فاکتورهای حرفه‌ای
 
-- Sales and invoicing
-- Inventory management
-- Customer and supplier management
-- Expense tracking
-- Financial reports with PDF/Excel export
-- Invoice and receipt printing
-- Solar Hijri calendar
-- Dari, Pashto, and English interfaces
-- Local data storage
+### 📦 موجودی کالا
+مدیریت محصولات، موجودی و کاتالوگ
 
-## Download
+### 👥 مشتریان و تأمین‌کنندگان
+پیگیری حساب‌ها، خریدها و معامله‌ها
 
-Download and run `AsanHesab-Setup-1.4.3.exe` from the [latest release](https://github.com/nasirmoheb/AsanHesab/releases/latest).
+    </td>
+    <td width="50%">
 
-**Current version:** 1.4.3
+### 📊 گزارش‌های مالی
+بررسی عملکرد و صادرات PDF/Excel
 
-**Platform:** Windows
+### 💸 مدیریت هزینه‌ها
+ثبت و دسته‌بندی هزینه‌های روزانه
 
-## Requirements
+### 🖨️ چاپ حرفه‌ای
+چاپ فاکتور و رسید در قالب‌های A4 و حرارتی
 
-- Windows 10 or later
-- 4 GB RAM minimum
-- 500 MB free disk space
+    </td>
+  </tr>
+</table>
 
-## Support
+- 🌙 محیط روشن و آماده برای کار روزمره
+- 📅 تقویم هجری شمسی
+- 🌐 رابط دری، پشتو و انگلیسی
+- 🔒 اطلاعات روی رایانه شما ذخیره می‌شود
+- ⚡ کار کامل بدون اینترنت
 
-Report issues or suggest improvements through [GitHub Issues](https://github.com/nasirmoheb/AsanHesab/issues).
+## نصب و اجرا | Download & Installation
+
+1. [آخرین انتشار](https://github.com/nasirmoheb/AsanHesab/releases/latest) را باز کنید.
+2. فایل `AsanHesab-Setup-1.4.3.exe` را دانلود کنید.
+3. مراحل نصب را اجرا کنید.
+
+**نسخه کنونی:** 1.4.3
+
+**سیستم عامل:** Windows 10 یا جدیدتر
+
+## شروع کار | Getting Started
+
+پس از نصب، آسان حساب را اجرا و یکی از گزینه‌های زیر را انتخاب کنید:
+
+- ساخت کسب‌وکار جدید
+- بارگذاری یک فایل ذخیره‌شده
+- استفاده از داده‌های نمونه
+
+## نیازمندی‌ها | Requirements
+
+| مورد | حداقل |
+|---|---|
+| سیستم عامل | Windows 10 / 11 |
+| حافظه RAM | 4 گیگابایت |
+| فضای آزاد دیسک | 500 مگابایت |
+
+## پشتیبانی | Support
+
+برای گزارش اشکال یا ارسال پیشنهاد، از [GitHub Issues](https://github.com/nasirmoheb/AsanHesab/issues) استفاده کنید.
+
+<div align="center">
+
+اگر آسان حساب مفید است، با دادن یک ستاره به پروژه حمایت کنید.
+
+**Made for Afghan businesses**
+
+</div>
